@@ -40,16 +40,30 @@ public class Bill {
 
     }
 
-    public static float calcBill(float monthUnit){
+    public static float calcBill(float monthUnit) {
         float amount;
-        if(monthUnit<=10){
-            amount =monthUnit*1;
-        } else if (monthUnit<=30) {
-            amount = monthUnit*10;
-        }else{
-            amount=monthUnit*2;
+
+        if (monthUnit <= 10) {
+            amount = monthUnit * 1;
+        } else if (monthUnit <= 30) {
+            monthUnit -= 10;
+            amount = 10 + (monthUnit * 10);
+        } else {
+            monthUnit -= 40;
+            amount = 310 + (monthUnit * 2);
         }
         return amount;
     }
+
+//
+//        if(monthUnit<=10){
+//            amount =monthUnit*1;
+//        } else if (monthUnit<=30) {
+//            amount = monthUnit*10;
+//        }else{
+//            amount=monthUnit*2;
+//        }
+//        return amount;
+//    }
 
 }
