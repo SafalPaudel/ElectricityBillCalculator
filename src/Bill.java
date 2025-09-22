@@ -55,15 +55,4 @@ public class Bill {
         return amount;
     }
 
-//
-//        if(monthUnit<=10){
-//            amount =monthUnit*1;
-//        } else if (monthUnit<=30) {
-//            amount = monthUnit*10;
-//        }else{
-//            amount=monthUnit*2;
-//        }
-//        return amount;
-//    }
-
 }
