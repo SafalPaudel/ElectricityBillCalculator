@@ -13,7 +13,6 @@ public class ErrorHand {
                 break;
             } catch (NumberFormatException e) {
                 System.out.println("Enter the digit only!");
-
             }
         }
     }
